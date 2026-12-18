@@ -1,6 +1,8 @@
 # Täglich lernen
 
 ## Routine
+  <img alt="Cloudy morning" src="https://octodex.github.com/images/cloud.jpg" width="100" align="right">
+  
 - [ ] Im [github blog](https://github.blog/) finden Sie Themenvorschläge.
 - [ ] Erfahre mehr über [GitHub Pages](https://skills.github.com/#first-day-on-github).
 - [ ] Meinen ersten Blogbeitrag in eine richtige Webseite umwandeln.
